@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personality Quiz | Clem's Digital Bird Journal</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Clem's Digital Bird Journal</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <div class="dropdown"><a href="birds.html">Birds</a>
+        <div class="dropdown-menu">
+          <a href="accipitriformes.html">Accipitriformes</a>
+          <a href="parrots.html">Psittaciformes</a>
+        </div>
+      </div>
+      <a href="quiz.html">Personality Quiz</a>
+    </nav>
+  </header>
+  <main>
+    <section class="subpage quiz-page">
+      <p class="quiz-intro"></p>
+      <h1>What Kind of Bird Are You?</h1>
+      <p class="quiz-note">Answer the questions below to find out>:)</p>
+      <form id="bird-quiz" class="quiz-card">
+        <fieldset>
+          <legend>1. Pick a perf day:</legend>
+          <label><input type="radio" name="q1" value="owl" required> Quiet day in</label>
+          <label><input type="radio" name="q1" value="macaw"> Somewhere fun and whimsical!</label>
+          <label><input type="radio" name="q1" value="vulture"> Running around in the park and catching bugs</label>
+          <label><input type="radio" name="q1" value="hummingbird"> Ermmm everything!</label>
+        </fieldset>
+        <fieldset>
+          <legend>2. How would your friends describe you?</legend>
+          <label><input type="radio" name="q2" value="owl" required> Observant, mysterious, stoic</label>
+          <label><input type="radio" name="q2" value="macaw"> Talkative, social, bubbly </label>
+          <label><input type="radio" name="q2" value="vulture"> Independent, observant, intelligent</label>
+          <label><input type="radio" name="q2" value="hummingbird"> Energetic, open minded, adventurous</label>
+        </fieldset>
+        <fieldset>
+          <legend>3. Choose a place to hang out:</legend>
+          <label><input type="radio" name="q3" value="owl" required> Library</label>
+          <label><input type="radio" name="q3" value="macaw"> A tropical rainforest</label>
+          <label><input type="radio" name="q3" value="vulture"> The top of a mountain</label>
+          <label><input type="radio" name="q3" value="hummingbird"> A garden:)</label>
+        </fieldset>
+        <fieldset>
+          <legend>4. It's snack time!:</legend>
+          <label><input type="radio" name="q4" value="owl" required> Uh something crunchy</label>
+          <label><input type="radio" name="q4" value="macaw"> Fruit fruit fruit fruit fruit</label>
+          <label><input type="radio" name="q4" value="vulture"> Literally anything idc</label>
+          <label><input type="radio" name="q4" value="hummingbird"> Something swuper sugar</label>
+        </fieldset>
+        <fieldset>
+          <legend>5. What's your ideal superpower?</legend>
+          <label><input type="radio" name="q5" value="owl" required> X-ray vision</label>
+          <label><input type="radio" name="q5" value="macaw"> Being able to speak any language</label>
+          <label><input type="radio" name="q5" value="vulture"> Flight ofc!</label>
+          <label><input type="radio" name="q5" value="hummingbird"> Super speed</label>
+        </fieldset>
+        <button type="submit">Okay, tell me my bird!</button>
+        <p id="quiz-result" class="quiz-result" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <section class="contact" id="contact">
+    <div class="contact-left">
+      <h2>CONTACT</h2>
+      <h3>Email:</h3><a href="mailto:clem.mayflower@gmail.com">clem.mayflower@gmail.com</a>
+    </div>
+    <form class="suggestion-form">
+      <h2>Have any suggestions? Let me know!</h2>
+      <fieldset>
+        <legend>What birds should be added next?</legend>
+        <label><input type="checkbox" name="bird" value="Wrens"> Wrens</label>
+        <label><input type="checkbox" name="bird" value="Hummingbirds"> Hummingbirds</label>
+        <label><input type="checkbox" name="bird" value="Seabirds"> Seabirds</label>
+        <label><input type="checkbox" name="bird" value="Doves"> Doves</label>
+        <label><input type="checkbox" name="bird" value="Woodpeckers"> Woodpeckers</label>
+      </fieldset>
+      <label class="other" for="other">Other:</label><textarea id="other" rows="3"></textarea>
+      <button type="submit">Submit</button>
+      <p class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+  <footer>© 2026 by Site Name; powered and secured by <a href="https://www.wix.com">Wix</a></footer>
+</body>
+
+</html>
